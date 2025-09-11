@@ -1,10 +1,10 @@
-# Clean Portfolio
+# Portfolio
 
 A personal portfolio website for Iyed Nasra, a PhD student in Computer Science.
 
 ## Live Demo
 
-You can find a live demo of the portfolio [here](https://iyednasra.github.io/clean_portfolio-/).
+You can find a live demo of the portfolio [here](https://iyednasra.github.io/portfolio/).
 
 ## Features
 
@@ -26,7 +26,7 @@ To use this portfolio for your own purposes, you can clone the repository and mo
 You can also modify the data in the `_data` directory to easily update the content of the portfolio.
 
 ```bash
-git clone https://github.com/IyedNasra/clean_portfolio-.git
+git clone https://github.com/IyedNasra/portfolio.git
 ```
 
 ## License
